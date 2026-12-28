@@ -9,14 +9,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --c1:#1f4e79; --c2:#f2b134; --c3:#3a7d44;
+  --c1:#1f4e79; --c2:#f2b134; --c3:#3a7d44; --t1:#1f4e79; --t3:#3a7d44; --b2:#c8880d; --b3:#3a7d44;
   --ink:#2b2340; --soft:#6b6385; --card:#ffffff; --bg:#fff8f0;
   --ok:#28a745; --okbg:#d4edda; --bad:#dc3545; --badbg:#f8d7da;
   --yellow:#fff3b0; --blue:#e3f0ff; --blueline:#5b9bff;
 }
 *{box-sizing:border-box}
 body{margin:0;font-family:Rubik,Arial,sans-serif;background:var(--bg);color:var(--ink);font-size:1.15em;line-height:1.9;text-align:right}
-.top{background:linear-gradient(120deg,var(--c1),var(--c2) 55%,var(--c3));color:#fff;padding:22px 16px 26px;text-align:center;
+.top{background:linear-gradient(120deg,var(--c1),var(--c2) 55%,var(--b3));color:#fff;padding:22px 16px 26px;text-align:center;
   border-radius:0 0 28px 28px;box-shadow:0 6px 20px rgba(0,0,0,.12)}
 .top{position:relative}
 .home-btn{position:absolute;top:10px;left:12px;background:rgba(255,255,255,.92);color:#5a3fd6;font-weight:700;font-size:.8em;
@@ -33,9 +33,9 @@ body.inq .me-btn{display:none}
 @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .box{background:var(--card);border-radius:18px;box-shadow:0 4px 18px rgba(60,40,120,.10);padding:20px 20px;margin:14px 0}
 .btn{display:inline-block;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:700;color:#fff;padding:12px 30px;border-radius:50px;
-  background:linear-gradient(120deg,var(--c2),var(--c3));box-shadow:0 4px 12px rgba(0,0,0,.15);transition:transform .15s}
+  background:linear-gradient(120deg,var(--b2),var(--b3));box-shadow:0 4px 12px rgba(0,0,0,.15);transition:transform .15s}
 .btn:hover{transform:translateY(-3px)}
-.btn.ghost{background:#fff;color:var(--c3);border:2px solid var(--c3);box-shadow:none}
+.btn.ghost{background:#fff;color:var(--t3);border:2px solid var(--t3);box-shadow:none}
 .btn[disabled]{opacity:.45;cursor:default;transform:none}
 .center{text-align:center}
 label{display:block;font-weight:500;margin:10px 0 2px}
@@ -43,7 +43,7 @@ input[type=text],select{width:100%;font:inherit;padding:10px 14px;border-radius:
 input[type=text]:focus,select:focus{outline:0;border-color:var(--c3)}
 .gradeNote{font-size:.85em}
 .lb{margin:14px 0 6px;border:2px dashed #ddd3f5;border-radius:14px;padding:8px 12px}
-.lb summary{cursor:pointer;font-weight:700;color:var(--c1)}
+.lb summary{cursor:pointer;font-weight:700;color:var(--t1)}
 .resume{background:#fff6d6;border:2px solid #f0b400;border-radius:16px;padding:10px 14px;margin-bottom:12px;text-align:center}
 .resume p{margin:4px 0}
 .hello{text-align:center;font-weight:800;font-size:1.15em;margin:4px 0 10px}
@@ -125,7 +125,7 @@ body.inq .pic img.gen{max-height:max(200px, 42vh)}
 .whint:hover{background:#ffe08a}
 .slot-row .slots{margin-top:22px;row-gap:28px}
 .slot-row{margin:6px 0}
-.slot-label{text-align:center;font-weight:700;color:var(--c3);font-size:.95em}
+.slot-label{text-align:center;font-weight:700;color:var(--t3);font-size:.95em}
 .slot{width:46px;height:54px;border-radius:10px;border:3px dashed #c9bdf2;background:#faf8ff;font-size:1.6em;font-weight:800;
   display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--ink);font-family:inherit}
 .slot.full{border-style:solid;border-color:var(--c3);background:#fff}
@@ -145,7 +145,7 @@ body.inq .pic img.gen{max-height:max(200px, 42vh)}
 /* רמה ג׳ – מגוון משחקים (שדה game בשאלה, 5.11.2026) */
 .g-box{background:#fff;border:3px solid var(--c3);border-radius:18px;padding:10px 12px;margin:8px 0;min-height:70px;position:relative}
 .g-box.drop{border-style:dashed;background:#faf8ff}
-.g-head{text-align:center;font-weight:800;color:var(--c3);margin-bottom:6px}
+.g-head{text-align:center;font-weight:800;color:var(--t3);margin-bottom:6px}
 .g-head .ic{font-size:1.5em;display:block;line-height:1.2}
 .g-count{font-weight:600;color:var(--soft);font-size:.85em}
 .g-chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
@@ -164,8 +164,8 @@ body.inq .pic img.gen{max-height:max(200px, 42vh)}
 .g-match{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px}
 .g-match .chip{border-radius:14px;width:100%;text-align:center}
 .g-verse{font-size:1.25em;line-height:2.4;text-align:center;background:var(--yellow);border-radius:14px;padding:10px}
-.g-blank{display:inline-block;min-width:80px;border:0;border-bottom:3px dashed var(--c3);background:#fff;border-radius:8px 8px 0 0;
-  font:inherit;font-weight:800;color:var(--c3);padding:0 8px;margin:0 3px;cursor:pointer;vertical-align:baseline}
+.g-blank{display:inline-block;min-width:80px;border:0;border-bottom:3px dashed var(--t3);background:#fff;border-radius:8px 8px 0 0;
+  font:inherit;font-weight:800;color:var(--t3);padding:0 8px;margin:0 3px;cursor:pointer;vertical-align:baseline}
 .g-blank.full{border-bottom-style:solid}
 .g-blank.ok{background:var(--okbg);color:var(--ink)}
 .g-blank.bad{background:var(--badbg);color:var(--ink)}
@@ -179,7 +179,7 @@ body.inq .pic img.gen{max-height:max(200px, 42vh)}
 .g-tf .t{flex:1}
 .g-tf .chip{padding:5px 12px}
 .g-tf.ok{border-color:var(--ok);background:var(--okbg)}.g-tf.bad{border-color:var(--bad);background:var(--badbg)}
-.g-num{font-size:2.2em;font-weight:800;text-align:center;letter-spacing:2px;min-height:1.6em;color:var(--c3)}
+.g-num{font-size:2.2em;font-weight:800;text-align:center;letter-spacing:2px;min-height:1.6em;color:var(--t3)}
 .g-pad{display:grid;grid-template-columns:repeat(3,64px);gap:8px;justify-content:center}
 .g-pad .tile{width:64px}
 .g-mem{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
@@ -203,8 +203,8 @@ span.chip{cursor:default}
 .g-temple.done .roof{transform:translateX(-50%) scale(1)}
 .g-word-row{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin:8px 0}
 .g-word-row .w{display:flex;gap:4px}
-.g-word-row b{width:36px;height:46px;border-bottom:3px solid var(--c3);font-size:1.5em;text-align:center;line-height:46px;background:#faf8ff;border-radius:6px 6px 0 0}
-.g-word-row b.full{color:var(--c3)}.g-word-row b.miss{color:var(--bad)}
+.g-word-row b{width:36px;height:46px;border-bottom:3px solid var(--t3);font-size:1.5em;text-align:center;line-height:46px;background:#faf8ff;border-radius:6px 6px 0 0}
+.g-word-row b.full{color:var(--t3)}.g-word-row b.miss{color:var(--bad)}
 .bank .tile.used{visibility:visible;opacity:.25;cursor:default}
 .g-sea{position:relative;height:260px;border-radius:18px;overflow:hidden;background:linear-gradient(#bfe6ff,#5aa9e6)}
 .g-fish{position:absolute;right:-45%;white-space:nowrap;font:inherit;font-weight:700;border:0;border-radius:30px;background:#fff;color:var(--ink);
@@ -215,17 +215,17 @@ span.chip{cursor:default}
 .g-say{text-align:center;color:var(--soft);font-size:.9em;margin:2px 0 6px}
 .crow{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:8px}
 /* סיום */
-.big{font-size:3.2em;font-weight:800;text-align:center;background:linear-gradient(120deg,var(--c1),var(--c3));-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1.2}
+.big{font-size:3.2em;font-weight:800;text-align:center;background:linear-gradient(120deg,var(--t1),var(--t3));-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1.2}
 .split{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
 .split div{background:#f6f2ff;border-radius:12px;padding:6px 14px;font-weight:500}
 .cert{border:4px double var(--c2);border-radius:22px;padding:20px;text-align:center;background:linear-gradient(160deg,#fffdf5,#fff3f8)}
-.cert .nm{font-size:1.8em;font-weight:800;color:var(--c3)}
+.cert .nm{font-size:1.8em;font-weight:800;color:var(--t3)}
 .boards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .board h3{margin:0 0 8px;font-size:1.1em}
 .board ol{margin:0;padding:0 22px 0 0}
 .board li{padding:3px 0;border-bottom:1px dashed #eee}
 .board li.me{background:#fff3b0;border-radius:8px}
-.board .pts{float:left;font-weight:800;color:var(--c3)}
+.board .pts{float:left;font-weight:800;color:var(--t3)}
 .board .cl{color:var(--soft);font-size:.8em}
 .badge-line{font-weight:800;font-size:1.15em;text-align:center}
 .myst{display:flex;align-items:center;justify-content:center;gap:10px;margin:4px 0 8px;cursor:pointer}
@@ -257,7 +257,7 @@ span.chip{cursor:default}
 .progress .gain{font-weight:800;color:#15803d;font-size:1.05em;margin:0 0 6px}
 .bbar{height:14px;border-radius:8px;background:#eee;overflow:hidden;margin:8px 0 4px}
 .bbar-fill{height:100%;background:linear-gradient(90deg,#fbbf24,#f59e0b);border-radius:8px;transition:width 1s ease-out}
-.fbk{margin:22px 0 0}.fbk summary{cursor:pointer;font-weight:700;color:var(--c1);list-style:none;text-align:center;padding:10px;border-radius:14px;background:var(--card);box-shadow:0 2px 10px rgba(60,40,120,.08)}
+.fbk{margin:22px 0 0}.fbk summary{cursor:pointer;font-weight:700;color:var(--t1);list-style:none;text-align:center;padding:10px;border-radius:14px;background:var(--card);box-shadow:0 2px 10px rgba(60,40,120,.08)}
 .fbk summary::-webkit-details-marker{display:none}.fbk .box{margin-top:8px}.fbk label{display:block;font-weight:600;margin:10px 0 4px}
 .fbk input[type=email]{width:100%;font:inherit;padding:10px 14px;border-radius:12px;border:2px solid #ddd3f5}
 .fbk textarea{width:100%;min-height:96px;font:inherit;padding:10px 14px;border-radius:12px;border:2px solid #ddd3f5;resize:vertical}
@@ -1640,7 +1640,7 @@ GAMES.verse = function (q, L) {
 GAMES.diff = function (q, L) {
   var words = String(q.b.text).split(/\s+/), want = q.answer.map(gPlain), need = want.length;
   var html = '<div class="g-ref"><b>' + gEsc(q.a.label) + "</b>" + gEsc(q.a.text) + "</div>" +
-    '<div class="g-ref" style="background:var(--yellow);border-color:var(--c3)"><b style="color:var(--c3)">' + gEsc(q.b.label) + "</b>" +
+    '<div class="g-ref" style="background:var(--yellow);border-color:var(--c3)"><b style="color:var(--t3)">' + gEsc(q.b.label) + "</b>" +
     words.map(function (w, i) { return '<button class="g-word" data-i="' + i + '">' + gEsc(w) + "</button>"; }).join(" ") + "</div>" +
     '<div class="g-say">👆 לוֹחֲצִים עַל ' + (need === 1 ? "הַמִּלָּה" : need + " הַמִּלִּים") + ' שֶׁיֵּשׁ רַק בַּפָּסוּק הַצָּהֹב' +
       (q.find ? ": " + q.find.map(function (f) { return "<b class=\"hl\">" + gEsc(f) + "</b>"; }).join(" ") : "") +   // find: מָה מְחַפְּשִׂים ("פֹּעַל", "רְכוּשׁ") – 6.11
